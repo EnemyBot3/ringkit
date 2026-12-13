@@ -1,0 +1,15 @@
+# Build output (out/ also holds local snapshots and keys from testing)
+out/
+build/
+*/build/
+.gradle/
+local.properties
+*.apk
+# Account state: refresh token and push credentials
+state.json
+ring-state.json
+# Throwaway tests that read the account state
+test/dev/ringkit/DrainTest.java
+test/dev/ringkit/PushTest.java
+test/parity/node_modules/
+test/parity/*.json
