@@ -28,6 +28,22 @@ and the push receiver follows [push-receiver](https://github.com/MatthieuLemoine
 - **Ported, not tested on hardware:** Ring Alarm (arming, siren, sensors, keypads, alarm dispatch), Smart Lighting,
   chimes, intercoms, location mode settings and sharing, and two-way talk. Reports welcome.
 
+## Android TV app
+
+1. Download `ringkit-tv-*.apk` from [Releases](https://github.com/EnemyBot3/ringkit/releases) and install it:
+   `adb connect <tv-ip>` then `adb install ringkit-tv-0.2.0.apk`
+2. Sign in on a computer with the CLI (`ringkit login`, below).
+3. Send the login to the TV (PowerShell):
+   ```
+   $s = [Convert]::ToBase64String([IO.File]::ReadAllBytes("$HOME\.ringkit\state.json"))
+   adb shell am start-foreground-service -n dev.ringkit.tv/.DoorbellService --es import64 $s
+   ```
+   On macOS or Linux: `adb shell am start-foreground-service -n dev.ringkit.tv/.DoorbellService --es import64 $(base64 -w0 ~/.ringkit/state.json)`
+4. Test it without the doorbell: `adb shell am start-foreground-service -n dev.ringkit.tv/.DoorbellService --ez test true`
+
+The app starts on boot. The TV uses the same push registration as the computer you signed in on, because Ring
+only delivers to the first one made under a login.
+
 ## Quick start (CLI)
 
 ```
