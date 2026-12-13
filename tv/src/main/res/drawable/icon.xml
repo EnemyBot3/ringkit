@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="320dp" android:height="180dp"
+    android:viewportWidth="320" android:viewportHeight="180">
+    <path android:fillColor="#FF16202A" android:pathData="M0,0h320v180h-320z" />
+    <!-- A doorbell: rounded body, camera dot, ring button. -->
+    <path android:fillColor="#FF2B3A48" android:pathData="M138,30h44a14,14 0 0 1 14,14v92a14,14 0 0 1 -14,14h-44a14,14 0 0 1 -14,-14v-92a14,14 0 0 1 14,-14z" />
+    <path android:fillColor="#FF0E1419" android:pathData="M160,58m-9,0a9,9 0 1 0 18,0a9,9 0 1 0 -18,0" />
+    <path android:strokeColor="#FF3FA9F5" android:strokeWidth="6" android:pathData="M160,108m-18,0a18,18 0 1 0 36,0a18,18 0 1 0 -36,0" />
+</vector>
