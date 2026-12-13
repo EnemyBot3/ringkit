@@ -3,8 +3,10 @@
 An unofficial Ring doorbell and camera library in plain Java (Java 8+, Android included; only dependency `org.json`),
 plus an Android TV app that pops up a live view when someone rings the doorbell.
 
-<p align="center"><img src="docs/demo.gif" alt="A doorbell pop-up with live video sliding in at the top right of a TV" width="800"></p>
-<p align="center"><sub>Mock-up of the TV app's pop-up, drawn from its layout code, with a frame from the doorbell standing in for the live feed.</sub></p>
+<p align="center"><img src="docs/demo.gif" alt="A doorbell pop-up with live video sliding in at the top right of a TV while a film plays" width="800"></p>
+<p align="center"><img src="docs/demo-home.gif" alt="The doorbell pop-up over a TV home screen" width="800"></p>
+<p align="center"><sub>Mock-ups of the TV app's pop-up, built from its layout code, with a doorbell snapshot as the feed.
+Film: <a href="https://durian.blender.org">Sintel</a> trailer, © Blender Foundation, CC BY 3.0.</sub></p>
 
 Not affiliated with or endorsed by Ring or Amazon. It uses Ring's private API, which can change without notice.
 
